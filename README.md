@@ -1,1 +1,1 @@
-# dialogEditor
+# Dialog Editor
